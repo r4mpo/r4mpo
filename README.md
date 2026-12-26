@@ -64,7 +64,7 @@ Atualmente atuando como **Desenvolvedor Full Stack Sênior na Logiks Tecnologia*
 ### 🏢 Grupo CRIAR (08/2023 - 01/2026)
 
 <p align="left">
-  <img src="https://grupocriar.com.br/images/site/logo/mandala.png" height="60"/>
+  <img src="https://grupocriar.com.br/images/site/logo/logo-criar.svg" height="60"/>
 </p>
 
 **Analista Programador PHP**
